@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BR-RP — Донат</title>
+<style>
+  :root{
+    --bg:#0b0d12; --panel:rgba(255,255,255,.045); --line:rgba(255,255,255,.10);
+    --text:#e8eaee; --dim:#9aa0aa; --accent:#4da3ff; --ok:#7fb069; --err:#d26a5c;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; color:var(--text); background:#0b0d12;
+    background-image:radial-gradient(1200px 600px at 20% -10%, #2a1e4a 0%, transparent 60%),
+                     radial-gradient(1000px 500px at 90% 10%, #0b2230 0%, transparent 55%);
+    font:15px/1.5 "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  .wrap{max-width:1040px; margin:0 auto; padding:32px 20px 64px}
+  header{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:26px}
+  header h1{font-size:22px; margin:0; letter-spacing:.3px}
+  header a{color:var(--dim); text-decoration:none; font-size:14px}
+  header a:hover{color:var(--text)}
+  .glass{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  }
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px}
+  .card{padding:16px; display:flex; flex-direction:column; gap:8px}
+  .card .name{font-weight:600}
+  .card .cat{font-size:12px; color:var(--dim); text-transform:uppercase; letter-spacing:.6px}
+  .card .price{margin-top:auto; font-size:20px; font-weight:700}
+  .card button{margin-top:10px}
+  button{
+    appearance:none; cursor:pointer; border-radius:10px; border:1px solid var(--line);
+    background:rgba(255,255,255,.07); color:var(--text); padding:10px 14px; font-size:14px;
+    transition:background .15s ease, transform .1s ease;
+  }
+  button:hover{background:rgba(255,255,255,.14)}
+  button:active{transform:translateY(1px)}
+  button.primary{background:rgba(77,163,255,.18); border-color:rgba(77,163,255,.45)}
+  button.primary:hover{background:rgba(77,163,255,.28)}
+  button:disabled{opacity:.45; cursor:not-allowed}
+  .panel{padding:18px; margin-top:22px}
+  .row{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+  .row + .row{margin-top:12px}
+  label{font-size:13px; color:var(--dim)}
+  input[type=text]{
+    flex:1 1 220px; min-width:180px; padding:10px 12px; border-radius:10px;
+    border:1px solid var(--line); background:rgba(0,0,0,.35); color:var(--text); font-size:14px;
+  }
+  input[type=text]:focus{outline:none; border-color:rgba(77,163,255,.55)}
+  .seg{display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .seg button{border:0; border-radius:0; padding:8px 16px; background:transparent}
+  .seg button.on{background:rgba(255,255,255,.14)}
+  .hint{font-size:13px; color:var(--dim)}
+  .msg{margin-top:14px; padding:12px 14px; border-radius:10px; display:none}
+  .msg.show{display:block}
+  .msg.ok{background:rgba(127,176,105,.14); border:1px solid rgba(127,176,105,.4)}
+  .msg.err{background:rgba(210,106,92,.14); border:1px solid rgba(210,106,92,.4)}
+  .code{font:600 18px/1.4 ui-monospace,Consolas,monospace; letter-spacing:1px; word-break:break-all}
+  .foot{margin-top:28px; font-size:12px; color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Донат BR-RP</h1>
+    <a href="./index.html">← на главную</a>
+  </header>
+
+  <div id="catalog" class="grid"></div>
+
+  <div class="panel glass">
+    <div class="row">
+      <label>Кому</label>
+      <div class="seg" id="mode">
+        <button data-mode="self" class="on">Себе</button>
+        <button data-mode="gift">В подарок</button>
+      </div>
+    </div>
+    <div class="row">
+      <label>Ваш ник</label>
+      <input type="text" id="buyer" placeholder="Ник в игре" maxlength="16">
+    </div>
+    <div class="row" id="recipientRow" style="display:none">
+      <label>Ник получателя</label>
+      <input type="text" id="recipient" placeholder="Кому подарок" maxlength="16">
+      <span class="hint">Код сможет активировать любой игрок — ник нужен для истории и поддержки</span>
+    </div>
+    <div class="row">
+      <div id="summary" class="hint">Выберите товар</div>
+      <button class="primary" id="buy" disabled>Оплатить</button>
+    </div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div class="foot">
+    Коды одноразовые, действуют 30 дней. Активация в игре: <b>/donate BRRP-XXXXX-XXXXX-XXXXX-XXXXX</b>
+  </div>
+</div>
+
+<script>
+// Адрес бэкенда оплаты. Пусто — оплата отключена, показываем сообщение.
+const DONATE_API = "";
+
+let products = [];
+let selected = null;
+let mode = "self";
+
+const el = id => document.getElementById(id);
+
+function money(n){ return n.toLocaleString("ru-RU") + " ₽"; }
+
+async function loadCatalog(){
+  try{
+    const r = await fetch("./donate-products.json", {cache:"no-store"});
+    products = await r.json();
+    render();
+  }catch(e){
+    el("catalog").innerHTML = '<div class="card glass">Не удалось загрузить каталог</div>';
+  }
+}
+
+function render(){
+  el("catalog").innerHTML = products.map(p => `
+    <div class="card glass">
+      <div class="cat">${p.category || "товар"}</div>
+      <div class="name">${p.name}</div>
+      <div class="hint">${p.desc || ""}</div>
+      <div class="price">${money(p.price)}</div>
+      <button data-id="${p.id}" class="${selected === p.id ? "primary" : ""}">
+        ${selected === p.id ? "Выбрано" : "Выбрать"}
+      </button>
+    </div>`).join("");
+
+  document.querySelectorAll("[data-id]").forEach(b => {
+    b.onclick = () => {
+      selected = b.dataset.id;
+      render();
+      updateSummary();
+    };
+  });
+}
+
+function updateSummary(){
+  const p = products.find(x => x.id === selected);
+  el("summary").textContent = p ? `Выбрано: ${p.name} · ${money(p.price)}` : "Выберите товар";
+  el("buy").disabled = !p;
+}
+
+document.querySelectorAll("#mode button").forEach(b => {
+  b.onclick = () => {
+    mode = b.dataset.mode;
+    document.querySelectorAll("#mode button").forEach(x => x.classList.toggle("on", x === b));
+    el("recipientRow").style.display = mode === "gift" ? "flex" : "none";
+  };
+});
+
+function show(text, ok){
+  const m = el("msg");
+  m.className = "msg show " + (ok ? "ok" : "err");
+  m.innerHTML = text;
+}
+
+el("buy").onclick = async () => {
+  const p = products.find(x => x.id === selected);
+  if(!p) return;
+  const buyer = el("buyer").value.trim();
+  const recipient = mode === "gift" ? el("recipient").value.trim() : buyer;
+
+  if(!buyer){ show("Укажите ваш ник", false); return; }
+  if(mode === "gift" && !recipient){ show("Укажите ник получателя", false); return; }
+  if(!DONATE_API){
+    show("Оплата временно недоступна — бэкенд ещё не подключён. Напишите в поддержку.", false);
+    return;
+  }
+
+  el("buy").disabled = true;
+  try{
+    const res = await fetch(DONATE_API + "/order", {
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({item:p.id, buyer, recipient, mode})
+    });
+    const data = await res.json();
+    if(data.payUrl){
+      location.href = data.payUrl;
+      return;
+    }
+    if(data.code){
+      show(`Оплачено. Ваш код: <div class="code">${data.code}</div>
+            Введите его в игре: /donate ${data.code}`, true);
+      return;
+    }
+    show(data.error || "Не удалось создать заказ", false);
+  }catch(e){
+    show("Сервер оплаты недоступен", false);
+  }finally{
+    el("buy").disabled = false;
+  }
+};
+
+loadCatalog();
+</script>
+</body>
+</html>
