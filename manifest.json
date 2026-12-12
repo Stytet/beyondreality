@@ -1,5 +1,5 @@
 {
-    "version":  "1.3.7",
+    "version":  "1.3.8",
     "base":  "https://raw.githubusercontent.com/Stytet/beyondreality/files",
     "files":  [
                   {
@@ -15096,6 +15096,16 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/intrinsic/slug.json",
                       "sha256":  "760B2CB6485B3B9042321507C55B92B1426BD800A51CA6584E7EAFFA7E8A444D",
                       "size":  27
+                  },
+                  {
+                      "path":  "mods/brrp_donate_tab-1.1.0.jar",
+                      "sha256":  "b57158d45dc7c54a282c24b2e8e04a53098e540333f5a583f7068ca3eb59b667",
+                      "size":  4327
+                  },
+                  {
+                      "path":  "config/brrp_donate_tab/guns.json",
+                      "sha256":  "9734446d9861e88a8fd1ffadf2a7e124bd364c6db30f3eaa8b4a3d1fce58d6b2",
+                      "size":  346
                   }
               ]
 }
