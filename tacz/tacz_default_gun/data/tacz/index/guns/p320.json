@@ -2,6 +2,6 @@
   "name": "tacz.gun.p320.name",
   "display": "tacz:p320_display",
   "data": "tacz:p320_data",
-  "tooltip": "tacz.gun.p320.desc",
+  "tooltip": "SIG P320 — модульный пистолет: армия США приняла его под обозначением M17.",
   "type": "pistol"
 }

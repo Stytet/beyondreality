@@ -3,6 +3,6 @@
   "display": "tacz:hk416d_display",
   "data": "tacz:hk416d_data",
   "type": "rifle",
-  "tooltip": "tacz.gun.hk416d.desc",
+  "tooltip": "HK416D — винтовка с газовым поршнем вместо прямой отдачи: надёжнее в грязи, чем M4.",
   "sort": 2
 }

@@ -2,6 +2,6 @@
   "name": "tacz.gun.m700.name",
   "display": "tacz:m700_display",
   "data": "tacz:m700_data",
-  "tooltip": "tacz.gun.m700.desc",
+  "tooltip": "Remington 700 — охотничья винтовка, ставшая базой армейских снайперских систем M24 и M40.",
   "type": "sniper"
 }

@@ -2,7 +2,7 @@
   "name": "tacz.gun.fn_evolys.name",
   "display": "tacz:fn_evolys_display",
   "data": "tacz:fn_evolys_data",
-  "tooltip": "tacz.gun.fn_evolys.desc",
+  "tooltip": "FN EVOLYS — лёгкий пулемёт нового поколения, представлен в 2021 году: на четверть легче прежних.",
   "type": "mg",
   "sort": 4
 }

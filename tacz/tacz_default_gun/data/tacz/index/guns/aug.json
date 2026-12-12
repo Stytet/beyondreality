@@ -3,6 +3,6 @@
   "display": "tacz:aug_display",
   "data": "tacz:aug_data",
   "type": "rifle",
-  "tooltip": "tacz.gun.aug.desc",
+  "tooltip": "Steyr AUG — первый массовый автомат схемы bullpup: компоновка «магазин за рукояткой», Австрия, 1977 год.",
   "sort": 10
 }

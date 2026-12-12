@@ -3,6 +3,6 @@
   "display": "tacz:g36k_display",
   "data": "tacz:g36k_data",
   "type": "rifle",
-  "tooltip": "tacz.gun.g36k.desc",
+  "tooltip": "G36K — укороченная версия G36 для экипажей бронетехники и штурмовых групп.",
   "sort": 10
 }

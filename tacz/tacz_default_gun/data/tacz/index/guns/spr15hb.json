@@ -3,6 +3,6 @@
   "display": "tacz:spr15hb_display",
   "data": "tacz:spr15hb_data",
   "type": "rifle",
-  "tooltip": "tacz.gun.spr15hb.desc",
+  "tooltip": "SPR-15HB — тяжёлый ствол для точной стрельбы на средние дистанции.",
   "sort": 4
 }

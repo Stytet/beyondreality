@@ -2,6 +2,6 @@
   "name": "tacz.gun.b93r.name",
   "display": "tacz:b93r_display",
   "data": "tacz:b93r_data",
-  "tooltip": "tacz.gun.b93r.desc",
+  "tooltip": "Beretta 93R — пистолет с очередью по три выстрела, создан в 1979 году для полиции и спецслужб.",
   "type": "pistol"
 }

@@ -2,6 +2,6 @@
   "name": "tacz.gun.m1911.name",
   "display": "tacz:m1911_display",
   "data": "tacz:m1911_data",
-  "tooltip": "tacz.gun.m1911.desc",
+  "tooltip": "M1911 Джона Браунинга: стоял на вооружении армии США 74 года — с 1911 по 1985.",
   "type": "pistol"
 }

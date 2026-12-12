@@ -1,5 +1,5 @@
 {
-    "version":  "1.3.5",
+    "version":  "1.3.7",
     "base":  "https://raw.githubusercontent.com/Stytet/beyondreality/files",
     "files":  [
                   {
@@ -13168,21 +13168,6 @@
                       "size":  2329
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/aa12_data.json",
-                      "sha256":  "13B4D76DC27FCA4FED3705F443E4ADFCCA53B4386AEBFBA7F060018DA8656AFA",
-                      "size":  2429
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/ai_awp_data.json",
-                      "sha256":  "1A9C82A87D81F0E50D75143FE4C032777E3D39C3A8EDD971F703845553214F34",
-                      "size":  2768
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/ak47_data.json",
-                      "sha256":  "DCD8D77467404FC694E97E9FEE0EB7D6F521EF8C39E64F3200E17FCA786EFC52",
-                      "size":  10528
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/aug_data.json",
                       "sha256":  "1703E01A01B66638A3DFDEC8F2FA7924A948CA5E6274C3927C8739ADB40FEEB4",
                       "size":  3262
@@ -13191,31 +13176,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/b93r_data.json",
                       "sha256":  "EB27753E6D53DE4A5E24A52094A93C91254972ADE9EC46ABDB970CAC0C7A5F10",
                       "size":  2467
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/cz75_data.json",
-                      "sha256":  "670F45744CE3D2570B513301BAA663B4C14577642E2E1CF2DA6687019D02EBE5",
-                      "size":  1621
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/db_long_data.json",
-                      "sha256":  "57DDA0870534621646DEC3FE3601164BC4749D72E1E294D75987D3CFBA2C800E",
-                      "size":  2273
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/db_short_data.json",
-                      "sha256":  "9EE4BC9C76714B1EFED2C146F3F43E2E3E65DA6EB6BD54F02502AEEB4C577400",
-                      "size":  2705
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/deagle_data.json",
-                      "sha256":  "F092BC8C3800D64F272D657CDF3BEF9071CA1B09EB1F3BE0023B865E7CA56F5D",
-                      "size":  2380
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/deagle_golden_data.json",
-                      "sha256":  "DF59CFF38557AD6E6B6C5FCFB740B46C08B7D4F288B3322B795F08A0F220410C",
-                      "size":  2462
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/fn_evolys_data.json",
@@ -13233,24 +13193,9 @@
                       "size":  2925
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/glock_17_data.json",
-                      "sha256":  "C7827015DCFCE1774FBCC43331144CA40852A47B751D85A293879ABA7679248A",
-                      "size":  1584
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/hk416d_data.json",
                       "sha256":  "250633A8CBFFC5D66D595C3CC7D32EF0789BE2DD5A3690F925F8F71BEDE19E04",
                       "size":  2971
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/hk_g3_data.json",
-                      "sha256":  "49B36670853FF49157A19A0645361DB5CCF87388E214D00A2197520636B48DD0",
-                      "size":  3318
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/hk_mp5a5_data.json",
-                      "sha256":  "053C822F3094F7276CEC1ADAB59412649452379AD8E65E7EB87A16415C11A85D",
-                      "size":  3266
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m1014_data.json",
@@ -13263,34 +13208,14 @@
                       "size":  2814
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m16a1_data.json",
-                      "sha256":  "921DCCB899633766694F3DB5A5394BEA62FEA8C231F6F985C2115652795FAF5F",
-                      "size":  2481
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m16a4_data.json",
-                      "sha256":  "211A8CBF31710E880D0619A84BC1D0EAE3DDECEE4F7E302E155E0708153B3262",
-                      "size":  2517
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m1911_data.json",
                       "sha256":  "0E946295B8C7AB65795DCA23E7C593A1D95475F243BD4B4CE935DE91021EFE5E",
                       "size":  1710
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m249_data.json",
-                      "sha256":  "82F1090CA8F33D0EE90D8EE98D5E8F1E218383C91E904103F257B9E16C823F47",
-                      "size":  2377
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m320_data.json",
                       "sha256":  "6338F60C34E398D69AEA9067CACB6EA7A386E08A32FD6ED37DBD6DC560744032",
                       "size":  2086
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m4a1_data.json",
-                      "sha256":  "E6F88E6DE3802D79618625078827C9F76A66A849A35E676177E4B0B690A405BD",
-                      "size":  3688
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m700_data.json",
@@ -13301,11 +13226,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m870_data.json",
                       "sha256":  "08BCC6A555B3FD880AC495CB9B777C9569DFD2328E403C5D6A5EB8B7CA4C40CE",
                       "size":  2860
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/m95_data.json",
-                      "sha256":  "70388CD50CB3BF6CA9EEEBE0D1330E952FF908B01A4798BEFAFE2FE2C72DCEBE",
-                      "size":  2869
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/minigun_data.json",
@@ -13338,29 +13258,9 @@
                       "size":  2433
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/rpg7_data.json",
-                      "sha256":  "3848F6299D9795116A12F6EDA449A848AC1B9E634BC23BADB1A455D7D1FBC903",
-                      "size":  2195
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/rpk_data.json",
-                      "sha256":  "ABF088D5B76E9DA855539C0781BC84A9A41DB3BAFB5CEF02949F752BE99EF904",
-                      "size":  5003
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/scar_h_data.json",
-                      "sha256":  "8659FB4936AC768C59C14B012FB4F49349E4CB9AF8E7A5FB368001DF81737970",
-                      "size":  3272
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/scar_l_data.json",
                       "sha256":  "309E471F7FEADB53DE73C24E416452E561F29FBA41E81787CC2CD1AF6FAEE7F6",
                       "size":  3130
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/sks_tactical_data.json",
-                      "sha256":  "1EF3DF0E7A57F05F273FFD69B2396C3FA5A4A54B1A7BA320C2F2F65624FDD02B",
-                      "size":  3105
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/spas_12_data.json",
@@ -13386,21 +13286,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/data/guns/type_81_data.json",
                       "sha256":  "ACD9294C36FD16998685E583AB38BD0BE13E3F62F627532DF799232868F6CABC",
                       "size":  3219
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/ump45_data.json",
-                      "sha256":  "7CEA36B639F374C05CE985739BD1CB28B8C70DD79B1EDFE763271333282215D3",
-                      "size":  2462
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/uzi_data.json",
-                      "sha256":  "C599339DCA1104ED6180F2DF7959A2B848E318C0D1206F69AF93E53E08F67E02",
-                      "size":  2481
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/data/guns/vector45_data.json",
-                      "sha256":  "057EB27241AEF4A5BFD1CAA33DC3CEFEA8968862597C11B51CCBF0D5FC357A68",
-                      "size":  2608
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/ammo/12g.json",
@@ -14003,239 +13888,124 @@
                       "size":  890
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/aa12.json",
-                      "sha256":  "7752C013F827384C3DADD7E4063ED91390368165D0F7E1B20B9FC3B6D7462398",
-                      "size":  165
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/ai_awp.json",
-                      "sha256":  "16D1606CBBC1B98B7164EC523AE9ABC6F247F47CA1EA749F3DBC955685467B63",
-                      "size":  159
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/ak47.json",
-                      "sha256":  "4E4FD68B5F754D98CD3C7FE8409E6AFF079FCFFD5CEE31303454508AE9F3DC33",
-                      "size":  616
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/aug.json",
-                      "sha256":  "D9F9C7B04232F2610046F451F344FEB7C9F287E5DE6D52EB7EF25D6FBC26B5B1",
-                      "size":  160
+                      "sha256":  "cc324b751307d62ae006076287b6b5735b5f60689971517e233bf3cb107f344c",
+                      "size":  322
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/b93r.json",
-                      "sha256":  "11E2F31F4EBCA8CCB727187500CA25629904E6491DF3814870E294E2E231A5B3",
-                      "size":  151
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/cz75.json",
-                      "sha256":  "9F08D2025A8538016C3B1A29AAB2ADFB978C7E23B26781C8ED842BD6C9699A3D",
-                      "size":  151
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/db_long.json",
-                      "sha256":  "16D2B43D361A906E2EEE1C49055497D127EBE0073E8F35A1109943A0CFC7106F",
-                      "size":  164
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/db_short.json",
-                      "sha256":  "1904EA6B9D6F38E1662E89BA10971527F8287D87760260CE5D3E147DF266586C",
-                      "size":  168
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/deagle.json",
-                      "sha256":  "FC619CBE3EDE9F55502F049690D10339934E1EBCBCF01FD43C44803698992F48",
-                      "size":  159
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/deagle_golden.json",
-                      "sha256":  "718F0E832D6FC84626FF588C4B8AB234313E5819279030998F62ECB0FC941B24",
-                      "size":  187
+                      "sha256":  "e0a8b2cf98353c47d6d6eb0f10464a7f4ea789c9ce23243023802f3fcade0bb9",
+                      "size":  296
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/fn_evolys.json",
-                      "sha256":  "7EF0BA7D8D8CC64CE37617C6A0E15AD2B63C513DB045AB65801291C4C85ACDB2",
-                      "size":  180
+                      "sha256":  "35c641d3796ab713b6a0bfd8806c3b949977f52fe47f8304a4347c743cefc072",
+                      "size":  328
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/fn_fal.json",
-                      "sha256":  "B432D0E56F32A5168D5EC685EE5B941ED668FFFD1027BB0795DB910CACA2AF40",
-                      "size":  625
+                      "sha256":  "2ab40c36140994bb38b12d80f2f00d80c8746cfb3a2d9ff7af1faea033befe1c",
+                      "size":  771
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/g36k.json",
-                      "sha256":  "9DBEE37494503A1EDD7FAEF4ED1604F8C4EFE5F5E708F6E80A0923E0CB26DB1B",
-                      "size":  164
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/glock_17.json",
-                      "sha256":  "DCEC2DAF6C4632965265BD6845D633BA95B18616BF3BBBBB55052E7D20349E4E",
-                      "size":  167
+                      "sha256":  "9b1e3d189d8e959bd8c701da612d050cbf1de0c44f918fd622348624af688942",
+                      "size":  284
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/hk416d.json",
-                      "sha256":  "7CA3D0CBB6C7DD2B39BC388B7AF9089EB9F422EA2C320DCDDD34AA6675DAC0D2",
-                      "size":  171
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/hk_g3.json",
-                      "sha256":  "C0D9FEA70EE9C0E18B9ABC1DA52DCA4DDF4707D7E75297B72BA0EDC055E881EB",
-                      "size":  167
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/hk_mp5a5.json",
-                      "sha256":  "AEF0F46D663655A54389FD93C1DF06BFB7B97C09CBEDAC184AFE05E4323A9324",
-                      "size":  164
+                      "sha256":  "bc0641285740f9d5f3feec503300d40cdb11ce76268e9585210fa9b243d2e7be",
+                      "size":  301
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m1014.json",
-                      "sha256":  "DF97B39814EDD70E679D0F5BA9BFF7AEBFAD0AE972E73C1BAADCA78095EA1CAE",
-                      "size":  216
+                      "sha256":  "97348a1c5010ab26e2242e6238f44c71e72e7b760c451ec983ca399ce3e87b4d",
+                      "size":  353
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m107.json",
-                      "sha256":  "9FC6B51EDC4E49AFF8A313EDF0FDCF504B2BAA632FDF1042BEBE856EE764009A",
-                      "size":  151
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m16a1.json",
-                      "sha256":  "DBD034893DE1202058DDCFD5A34F06444688A1260160EFEC58C508313950715C",
-                      "size":  167
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m16a4.json",
-                      "sha256":  "FB774382A26645E2A18406C1D1F8A3939995062D2D495DFE0D25DBFF6AE37F57",
-                      "size":  167
+                      "sha256":  "965d014db802d6daccd169a7163aec8e14f5fd771a235b7168ea35da1d4c7c4b",
+                      "size":  242
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m1911.json",
-                      "sha256":  "EA79B2824F0EEC1604EAB2820CB2233A16AD5EA971CC45F1D2140D52ED5777CD",
-                      "size":  155
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m249.json",
-                      "sha256":  "749E976CB87F52FF06ABD1C13807B89444D0AEEFC51F6E56D4699E08C77FC34F",
-                      "size":  160
+                      "sha256":  "27cf9eecc972cbeb4be3d0e8a833ca0057bc0cf16859ab32733ef8c47ddb9c08",
+                      "size":  268
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m320.json",
-                      "sha256":  "85B5F606011E68776C913E5D9B0A54A5B95253760C3B1BE678870F66B88CBF24",
-                      "size":  148
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m4a1.json",
-                      "sha256":  "A3E03C5D1AE3D692D2C3ADF163A970F9B92FF43E9588FCC0E3B624EA9905E8ED",
-                      "size":  163
+                      "sha256":  "9adb625f408b503eeaf639747141bde1245182e5270bc21868cfb474e3665fab",
+                      "size":  234
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m700.json",
-                      "sha256":  "88EE17E906EEBFAE69A04FFB41DFD0E97C8A49A3BD8E06ED76A0520AE4797747",
-                      "size":  151
+                      "sha256":  "ef616b74eb44fbb4b00412b7c9619fd49f6a9b8ca4dc1233cd753ff85db44557",
+                      "size":  286
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m870.json",
-                      "sha256":  "D1BA36D5D99D0FAC8827B1142E97AEBD378D1C05AB80FAD6231B9B49730216B0",
-                      "size":  212
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/m95.json",
-                      "sha256":  "869E08F7A3595A0F18E257F54202A00A19FE0CFAB1853D4A3679E056FE3574B6",
-                      "size":  147
+                      "sha256":  "a5792ea6fe607b3661a9c5d2b8af08b5b874c1bec4e9fc8b7575179ce75d09da",
+                      "size":  324
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/minigun.json",
-                      "sha256":  "1A8043FD457AC59BB30CE2A8D4197C9039F1C5EA9043F10125C2C6138F42E7FD",
-                      "size":  625
+                      "sha256":  "c44b994ab97291eb470444d3498ec6581286b0fd52c915a38ff9e0769d7279d4",
+                      "size":  763
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/mk14.json",
-                      "sha256":  "19FDBB0DEAF60DD155ADBCCC70C52DD39E271C4285C951025045DCD561E5651E",
-                      "size":  163
+                      "sha256":  "06faee8ad47108618fa3704499fd01a405beca76e8061e9924a4ef5e183c726e",
+                      "size":  276
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/p320.json",
-                      "sha256":  "222E4446AB5F39B7013FE3FC5580031F2526ADF35A2BEFA3D5546D4E84B61004",
-                      "size":  151
+                      "sha256":  "17e690d10138eff0ea5f64556559018d13552a7a22afa4eedfc09f17686227be",
+                      "size":  265
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/p90.json",
-                      "sha256":  "7FC2C8DAF799EE3BF2A46032491FDDA8F5924946E50559B198A64B51335FFE1C",
-                      "size":  144
+                      "sha256":  "7281fce840d9878d22f12cc4dcb2833bb7d4d0dcbd34024e22c15c768c5f39c7",
+                      "size":  257
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/qbz_191.json",
-                      "sha256":  "40D2F9D6103E10312B26BACB4F838546D0C1CD36F0AAE8DA108BF936FAEBE2E9",
-                      "size":  629
+                      "sha256":  "80a36f16ac4a9e44e12596d342fa0fe3a08293aee8baf28acb487c4e944100bb",
+                      "size":  746
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/qbz_95.json",
-                      "sha256":  "782133430D033FD7F258C32F8226F073A7556FF25F2188541119EC0BE143556F",
-                      "size":  624
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/rpg7.json",
-                      "sha256":  "65841CCF35590E69773D87C7B845746031F061904B00D88C2FF9D3FA57C0FD99",
-                      "size":  148
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/rpk.json",
-                      "sha256":  "ABD51EEABCDAC2F5397EC9031A917D69C5EE32F3E15C119D0CC78F8182391EE4",
-                      "size":  189
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/scar_h.json",
-                      "sha256":  "5E26A663D0144A955E8A00D4910B6DC8F8E22C69B478510E51CFF72CC74A431A",
-                      "size":  171
+                      "sha256":  "33a9e9c1d5bab3f9d6f0cfa8d20e1ee392ac56a82cd8a8cbfd62075b50bf4000",
+                      "size":  712
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/scar_l.json",
-                      "sha256":  "47B4AB29D9B7961C92BB348F96BECC4364601353883CD5B80ED25DD137F53BDB",
-                      "size":  171
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/sks_tactical.json",
-                      "sha256":  "6FE66C298C729E86BCD13EF53046FED5AB0A114E2FEF02BD8A5A3C02A710FF12",
-                      "size":  182
+                      "sha256":  "97874ccd3171b0e1898a9a63c0fd7bdd457f6105d628c74894e6039586bc7cee",
+                      "size":  250
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/spas_12.json",
-                      "sha256":  "5523C9BDDB7456F312E189DCE0B4F6B930DAF4AD098DE2BC9F791FF167A914E9",
-                      "size":  211
+                      "sha256":  "51034f2d2d1c172e6596b9270ead9d345f8fb3634d86563a7c2af2fcb5a47397",
+                      "size":  326
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/spr15hb.json",
-                      "sha256":  "5055969FD3C3A88BEDAC2CDC55318AB5B2A347A67BEE06958DB041ECBFEB1F5D",
-                      "size":  175
+                      "sha256":  "83c6b091f4f031192bfa881d0fb85c05ae56c045c95995a9fd307a34c8d9ad57",
+                      "size":  276
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/springfield1873.json",
-                      "sha256":  "0EE1AC40B653E6764C884237AE5096EDD3441A357077499404A62B5816AA7029",
-                      "size":  195
+                      "sha256":  "2ebc40f8fcb16d0eaa352f709e52e286631e9e510757d83813a0fe3987bd8086",
+                      "size":  320
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/timeless50.json",
-                      "sha256":  "6C8C4305D65BE4EA703FB2D4A51D571913E62B4C151A04F0D9ACA7A78DC249AB",
-                      "size":  175
+                      "sha256":  "74cdf505ab514b8b6029384d1cc84f63bb624d1d8115d58dce33f0dbfb75454d",
+                      "size":  254
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/index/guns/type_81.json",
-                      "sha256":  "8A4430B44AF39ECBF0237AC287EA15FE0E520B6479295FEFB1F919C20ED98606",
-                      "size":  628
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/ump45.json",
-                      "sha256":  "9CCE50A589A47C9A613112E9A4D5AF15F6AA990B8CC2B09FE1EF0346B160E0CD",
-                      "size":  152
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/uzi.json",
-                      "sha256":  "9B939AB3E1CEDCAAC6249913548B56FD113DD45E1A2B2283B241244009451740",
-                      "size":  144
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/index/guns/vector45.json",
-                      "sha256":  "FE5346B0B94533FFE516DB4202C3369139804FBE89E304F6B18E89A0004B612E",
-                      "size":  164
+                      "sha256":  "f5fbf11f202f04883d72bdd68043365fa1ba4dc86478f8dfa1891bb970a93131",
+                      "size":  757
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/ammo/12g.json",
@@ -14803,21 +14573,6 @@
                       "size":  321
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/aa12.json",
-                      "sha256":  "3B696FE268943E052820A2BBF2B6641C78E6D8147EF462D978AA8F1AB59D9E75",
-                      "size":  472
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/ai_awp.json",
-                      "sha256":  "36075184A84803E3157B6734921B09EEBD0511F03ED328F1D2EA52824FAF98CE",
-                      "size":  542
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/ak47.json",
-                      "sha256":  "63F8E891DC6F38BA349AD0C842E05B155D2D412EBE820A587C93969E968FDD74",
-                      "size":  386
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/aug.json",
                       "sha256":  "15CE0CC24B8747FD59FCC81481791B0B5F29BFAB5EF7789D65269DBD8C9FC857",
                       "size":  472
@@ -14826,31 +14581,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/b93r.json",
                       "sha256":  "3555D448D86A94696C4C2426C263E40B32AB8A5C98426DF59FF911B3264FB056",
                       "size":  385
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/cz75.json",
-                      "sha256":  "36A3897E9727E1D390514D29BB9FF85347907E35DDBDCDBBFD829DDFE08FC557",
-                      "size":  213
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/db_long.json",
-                      "sha256":  "4F55F1378CF2625CFCFE8E18309F755848629D5AC293741CE0BE0D06CF457C2B",
-                      "size":  304
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/db_short.json",
-                      "sha256":  "920A47032F5D8CCA285CFEBCF72485E0FB8AAF64CF461903C70594687D1E976B",
-                      "size":  303
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/deagle.json",
-                      "sha256":  "51B04658DD855A01C0AAD55CAA864BB39A10C0E1AA9F567A980E7952C5257117",
-                      "size":  455
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/deagle_golden.json",
-                      "sha256":  "5409E4FD89817F68F84B0468B4CFF30D9AFB31A32B9A209A23E53A9DEA75F3BA",
-                      "size":  463
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/fn_evolys.json",
@@ -14868,24 +14598,9 @@
                       "size":  386
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/glock_17.json",
-                      "sha256":  "E4E20E085685160D9F2050B51A5DA73F620244AA4647243BE25FD3A7FB14C7D4",
-                      "size":  217
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/hk416d.json",
                       "sha256":  "88CA517D287905B5F102302038441CF767E0CCE986E7AF59B775D54DF90149E3",
                       "size":  457
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/hk_g3.json",
-                      "sha256":  "820128413A2EAB63EF947F0BC130278A9BF6F69B1791DC51DB40B3BED74BB6B4",
-                      "size":  386
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/hk_mp5a5.json",
-                      "sha256":  "4D1FD6965545912F7B2B7D717CFE4ACD87D21F5E32DD67691891BFC14D785CCD",
-                      "size":  302
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m1014.json",
@@ -14898,34 +14613,14 @@
                       "size":  631
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m16a1.json",
-                      "sha256":  "6F8D7E032338091C3608B5E571D18DF8927B04B01F62FBD705B5D044140A0E3C",
-                      "size":  386
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m16a4.json",
-                      "sha256":  "52E756CFEEE18D43F7CF588AFA876B43CE5A10BC8A56AB22F73E42AAC23CE968",
-                      "size":  386
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m1911.json",
                       "sha256":  "9F70C0D59A36A726C178E2DCA2C7E12F30E32DF89267E6917A72344E8F30C1E6",
                       "size":  301
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m249.json",
-                      "sha256":  "7773A60FF8336F6B3624353A88C5415FFF485E77B1FA05AF3A16C6BB62A3B40D",
-                      "size":  473
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m320.json",
                       "sha256":  "8990F16E9AD4B6C8B43DAC7E382348A60033D2EF5BDD213E86573918282D31D2",
                       "size":  385
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m4a1.json",
-                      "sha256":  "1ACDC77142634F260C41570F928A8A161923FE273793EB624727A1918256BBCF",
-                      "size":  446
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m700.json",
@@ -14936,11 +14631,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m870.json",
                       "sha256":  "58FA77E53F89309525E5EEA0C1A3EDF6C6BAB0DA088C16EA5B9DBD86FBCD817E",
                       "size":  301
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/m95.json",
-                      "sha256":  "F115CC4256F2819B380466C909F513BB33928F3E73E0F374485B7084AE1F9A6C",
-                      "size":  630
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/minigun.json",
@@ -14973,29 +14663,9 @@
                       "size":  473
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/rpg7.json",
-                      "sha256":  "0950F6216801CF68972D1F8EC6A4285346A7FE36B5A2D49324C14A8EFB8BCE9A",
-                      "size":  472
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/rpk.json",
-                      "sha256":  "F97184E643F9490501BB649D24501E9F38D9BB90C4E0C5CBC21E1DB98B813ED8",
-                      "size":  538
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/scar_h.json",
-                      "sha256":  "F18DB88E91D3AD34C4D07F87D36089596DBEA3EF7D0B3739FD5AF461C4E10EBB",
-                      "size":  474
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/scar_l.json",
                       "sha256":  "D1923B870E8ECE07C1853ECC19D368B494F4A3A5E296323D136298091C12E16F",
                       "size":  387
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/sks_tactical.json",
-                      "sha256":  "BB573C0E6D4286EF18014FF7A926DC31728CDD8BD5CB04426546D89F31908828",
-                      "size":  455
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/spas_12.json",
@@ -15021,21 +14691,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/type_81.json",
                       "sha256":  "F7057A2F1605A0A0E681D1FB43016530B9E7775F963E7452B95732A5BE63DB3D",
                       "size":  304
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/ump45.json",
-                      "sha256":  "621CE7F48997369ECBE4253CA2ED98591372D7D6E44C945271A56B710D5CB318",
-                      "size":  386
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/uzi.json",
-                      "sha256":  "8E3DC729FECD9D1D8DE1B93C12E3C01F42B0D6F3D831CA5DF38D28C3157C54CC",
-                      "size":  212
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/recipe/gun/vector45.json",
-                      "sha256":  "01B4E7358B453648915D04858E525BF0BD30130C1C61DB9244CCD64DBEE7E243",
-                      "size":  477
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/recipe_filters/default.json",
@@ -15323,21 +14978,6 @@
                       "size":  40
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/aa12.json",
-                      "sha256":  "8BA83EF6BA44AD3D296661A7C44753434948E1D8E66FD0A38DDE8116E673C5E0",
-                      "size":  178
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/ai_awp.json",
-                      "sha256":  "46BCCBEB1C08B0E7A3F34DEAFEEFE530E0A801BD804F8A8BFCC9583E8A3AF6AF",
-                      "size":  123
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/ak47.json",
-                      "sha256":  "4B3B0C9CA6B2F4F4D34DBEB8F7E391886AF6EB6849E76634C31A26DCE3BF4005",
-                      "size":  278
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/aug.json",
                       "sha256":  "E91A11CA7016718218DF7EDC1F91B456145BF48644851DABC6D664A37051CF42",
                       "size":  232
@@ -15346,31 +14986,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/b93r.json",
                       "sha256":  "A3BC09FF03B5094110DE5F990FEA4B5954AE3453BDBADF7325BC1908BC745399",
                       "size":  213
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/cz75.json",
-                      "sha256":  "B31316D20095287761C725A522F64EA4959923CD7EB24DB675FD52B30953DD1C",
-                      "size":  107
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/db_long.json",
-                      "sha256":  "0B61E6A40CA26B75ED152E4CF9C757C2AEEF2DE61B5F3D1118388EEA2C0C8C94",
-                      "size":  66
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/db_short.json",
-                      "sha256":  "D9FDD0A4CBF186FB8419ECE6EBFCAD36A102BDAB3B54F1CC1673EAF4B97D38E7",
-                      "size":  92
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/deagle.json",
-                      "sha256":  "C765A9D2FE20B9B8BE67943BFA0A1234FB50AC30D5868917A1A4758B1D137229",
-                      "size":  151
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/deagle_golden.json",
-                      "sha256":  "8C12963CADB6F2F0B21B9531B931A99DB8D4CF38CB7B42D66B769E0A4DDF024B",
-                      "size":  154
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/fn_evolys.json",
@@ -15388,24 +15003,9 @@
                       "size":  164
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/glock_17.json",
-                      "sha256":  "0388F9BD9B16F808AC6EF2398BD58936303B187AE366C4EE01FFB5B035D5B037",
-                      "size":  131
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/hk416d.json",
                       "sha256":  "DAD24F3B247A3BE1BE80FFEA61F859F5777E955A4B0B00C397AA376B530923D1",
                       "size":  193
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/hk_g3.json",
-                      "sha256":  "706F4E8676B9C4A079F9A8D9B8764E1FD4509B935B72F06CFE94CF775A354915",
-                      "size":  211
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/hk_mp5a5.json",
-                      "sha256":  "E78F0103821799F21A49C43651438E2C80D4699288F79A9FC5A69696CD3CD44D",
-                      "size":  251
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m1014.json",
@@ -15418,29 +15018,9 @@
                       "size":  127
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m16a1.json",
-                      "sha256":  "5E1A638BB436E1CC8220EE4ADA0FCCF0A30EE96A5461E6EA2C9F7EA38EBE422B",
-                      "size":  189
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m16a4.json",
-                      "sha256":  "CB10444843DB3030F68CBAE34CDED1ACAE31A9CE5D0BDB934131F4DE7A883FF5",
-                      "size":  212
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m1911.json",
                       "sha256":  "3EECBE0EAD982C4378888D83944107ED1DB5578798377BB605A2D045077C0DF7",
                       "size":  83
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m249.json",
-                      "sha256":  "67B199176D0CBDB5A2A2ED7DFDE2D311D19A7E10F40400FDC5AE0A2D1B9C3357",
-                      "size":  218
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m4a1.json",
-                      "sha256":  "49453B55326FC268182F84004E96968BDCECD45455F0881ED83551EC8E60DD31",
-                      "size":  215
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m700.json",
@@ -15451,11 +15031,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m870.json",
                       "sha256":  "5045437766F2E4ACD39120F56B8CEA719A6874F5C711AE5AC9D5768436AFCE68",
                       "size":  118
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/m95.json",
-                      "sha256":  "E09B3085AA7293E476CABC7CF5D68FA1F0196B4BB8F10D3539B1B3153D8E4349",
-                      "size":  150
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/mk14.json",
@@ -15488,24 +15063,9 @@
                       "size":  123
                   },
                   {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/rpk.json",
-                      "sha256":  "A456A152ECFFEB600C737D8255EAB03B7A302AFF1BCF88C29C7B3996F37E1FA5",
-                      "size":  276
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/scar_h.json",
-                      "sha256":  "C41188ECBF5C93630A3A6E3D4F7C53105FF3A6132E8156179C7D8234F2F0499C",
-                      "size":  158
-                  },
-                  {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/scar_l.json",
                       "sha256":  "B80D99D0DD72545121C75F7E33F9A6AF4364EDFEE71601D0947C9ED2B1D25DC6",
                       "size":  164
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/sks_tactical.json",
-                      "sha256":  "7DE28E713CBF7510ABD0B3EE6C16D5F68B1C8F160FBC6832E00AD0F6BF73F71B",
-                      "size":  166
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/spas_12.json",
@@ -15531,21 +15091,6 @@
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/type_81.json",
                       "sha256":  "835978FE24BB6E9F434084583EC99CA0D2430E59E07063B62F0CE9CABBF87462",
                       "size":  218
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/ump45.json",
-                      "sha256":  "4D2594F3504CB1995169413534575CDD36597C6E87F075C94C31C64DF37B732A",
-                      "size":  255
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/uzi.json",
-                      "sha256":  "DDD172470EB4C88D267BC489AF706B3C0E175C18C24EF963FDD93916E6ADE9CC",
-                      "size":  249
-                  },
-                  {
-                      "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/allow_attachments/vector45.json",
-                      "sha256":  "941AEA98BC6205647AD1632C30DA7ABB011D6451B4CDEBFA3D60DF6159946F35",
-                      "size":  294
                   },
                   {
                       "path":  "tacz/tacz_default_gun/data/tacz/tacz_tags/attachments/intrinsic/slug.json",

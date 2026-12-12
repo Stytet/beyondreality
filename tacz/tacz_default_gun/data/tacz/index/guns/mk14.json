@@ -2,7 +2,7 @@
   "name": "tacz.gun.mk14.name",
   "display": "tacz:mk14_display",
   "data": "tacz:mk14_data",
-  "tooltip": "tacz.gun.mk14.desc",
+  "tooltip": "Mk 14 EBR — доработанная M14 в алюминиевом шасси для снайперов армии США.",
   "type": "rifle",
   "sort": 4
 }

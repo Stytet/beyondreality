@@ -2,6 +2,6 @@
   "name": "tacz.gun.springfield1873.name",
   "display": "tacz:springfield1873_display",
   "data": "tacz:springfield1873_data",
-  "tooltip": "tacz.gun.springfield1873.desc",
+  "tooltip": "Springfield Model 1873 — карабин эпохи Дикого Запада с откидной крышкой ствольной коробки.",
   "type": "sniper"
 }

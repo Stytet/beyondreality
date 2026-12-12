@@ -2,7 +2,7 @@
   "name": "tacz.gun.spas_12.name",
   "display": "tacz:spas_12_display",
   "data": "tacz:spas_12_data",
-  "tooltip": "tacz.gun.spas_12.desc",
+  "tooltip": "Franchi SPAS-12 — дробовик с режимами помпы и полуавтомата, звезда кино 1980-х.",
   "type": "shotgun",
   "item_type": "modern_kinetic",
   "sort": 2

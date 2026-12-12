@@ -2,7 +2,7 @@
   "name": "tacz.gun.scar_l.name",
   "display": "tacz:scar_l_display",
   "data": "tacz:scar_l_data",
-  "tooltip": "tacz.gun.scar_l.desc",
+  "tooltip": "FN SCAR-L — версия SCAR под патрон 5.56×45 для спецназа США.",
   "type": "rifle",
   "sort": 4
 }
