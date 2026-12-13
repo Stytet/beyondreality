@@ -1,7 +1,6 @@
 [
   "brrp:ai_awp",
   "brrp:m4",
-  "brrp:m4a1",
   "brrp:t81s",
   "brrp:type20",
   "brrp:glock_18c",
@@ -14,5 +13,10 @@
   "daffas_arsenal:mp5k",
   "daffas_arsenal:apacoba9_sup",
   "daffas_arsenal:g36",
-  "daffas_arsenal:p99_hak"
+  "daffas_arsenal:p99_hak",
+  "brrp:cs_awp",
+  "brrp:nitro_505",
+  "brrp:ssg08",
+  "brrp:t81sr",
+  "daffas_arsenal:sgputer2"
 ]

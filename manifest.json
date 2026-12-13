@@ -1,5 +1,5 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "base":  "https://raw.githubusercontent.com/Stytet/beyondreality/files",
     "files":  [
                   {
@@ -15099,8 +15099,8 @@
                   },
                   {
                       "path":  "config/brrp_donate_tab/guns.json",
-                      "sha256":  "9734446d9861e88a8fd1ffadf2a7e124bd364c6db30f3eaa8b4a3d1fce58d6b2",
-                      "size":  346
+                      "sha256":  "b322f6044f448622c898679cd9f873ba62717d6566711c1ec52cf5aeb761bd28",
+                      "size":  433
                   },
                   {
                       "path":  "mods/brrp_donate_tab-1.3.0.jar",
