@@ -1,5 +1,5 @@
 {
-    "version":  "1.4.3",
+    "version":  "1.4.4",
     "base":  "https://raw.githubusercontent.com/Stytet/beyondreality/files",
     "files":  [
                   {
@@ -15103,9 +15103,9 @@
                       "size":  433
                   },
                   {
-                      "path":  "mods/brrp_donate_tab-1.4.0.jar",
-                      "sha256":  "cf564bb1ec22b6a1325ea676f052a7682c319ba230539b68859f9100901a9362",
-                      "size":  5218
+                      "path":  "mods/brrp_donate_tab-1.5.0.jar",
+                      "sha256":  "7f1d664c2f9c889885cc33f1e33029d50f111a405e143906116fce7f494996c2",
+                      "size":  5640
                   }
               ]
 }
