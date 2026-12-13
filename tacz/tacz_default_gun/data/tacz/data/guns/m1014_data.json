@@ -119,9 +119,5 @@
     "loop_feed": 0.33,
     "loop_feed_2": 0.4
   },
-  "allow_attachment_types": [
-    "muzzle",
-    "scope",
-    "extended_mag"
-  ]
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"]
 }

@@ -125,14 +125,7 @@
       "prep": 0.1
     }
   },
-  "allow_attachment_types": [
-    "scope",
-    "stock",
-    "grip",
-    "muzzle",
-    "extended_mag",
-    "laser"
-  ],
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"],
   "exclusive_attachments": {
   }
 }

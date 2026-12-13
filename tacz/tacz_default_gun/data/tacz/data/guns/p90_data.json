@@ -73,11 +73,7 @@
       "other_inaccuracy": -2.1
     }
   },
-  "allow_attachment_types": [
-    "scope",
-    "muzzle",
-    "laser"
-  ],
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"],
   "recoil": {
     "pitch": [
       {"time": 0, "value": [0.65, 0.65]},

@@ -107,9 +107,5 @@
       "prep": 0.1
     }
   },
-  "allow_attachment_types": [
-    "extended_mag",
-    "scope",
-    "muzzle"
-  ]
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"]
 }

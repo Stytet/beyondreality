@@ -109,11 +109,7 @@
       "prep": 0.1
     }
   },
-  "allow_attachment_types": [
-    "muzzle",
-    "extended_mag",
-    "laser"
-  ],
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"],
   "builtin_attachments": {
     "scope": "tacz:scope_aug_default"
   },

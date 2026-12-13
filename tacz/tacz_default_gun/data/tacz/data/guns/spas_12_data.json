@@ -139,12 +139,7 @@
     "intro_empty_feed_semi": 1.02,
     "loop_feed": 0.45
   },
-  "allow_attachment_types": [
-    "extended_mag",
-    "stock",
-    "scope",
-    "muzzle"
-  ],
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"],
   "can_crawl": true,
   "can_slide": false,
   "fire_sound": {

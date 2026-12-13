@@ -54,10 +54,7 @@
   "fire_mode": [
     "semi"
   ],
-  "allow_attachment_types": [
-    "muzzle",
-    "extended_mag"
-  ],
+  "allow_attachment_types": ["scope", "muzzle", "grip", "stock", "extended_mag", "laser"],
   "recoil": {
     "pitch": [
       {"time": 0, "value": [2.75, 2.75]},
