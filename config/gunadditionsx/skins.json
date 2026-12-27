@@ -1,0 +1,424 @@
+{
+    "skin_item":  "minecraft:white_dye",
+    "skin_lore":  "\u0026f| \u00267Скин надет: {skin}",
+    "m4_skins":  {
+                     "primary_gunid":  "brrp:m4",
+                     "skins":  [
+                                   {
+                                       "skinid":  "brrp:m41",
+                                       "item_name":  "M4A1 | Скин 1",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  1
+                                   },
+                                   {
+                                       "skinid":  "brrp:m42",
+                                       "item_name":  "M4A1 | Скин 2",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  2
+                                   },
+                                   {
+                                       "skinid":  "brrp:m43",
+                                       "item_name":  "M4A1 | Скин 3",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  3
+                                   },
+                                   {
+                                       "skinid":  "brrp:m44",
+                                       "item_name":  "M4A1 | Скин 4",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  4
+                                   },
+                                   {
+                                       "skinid":  "brrp:m46",
+                                       "item_name":  "M4A1 | Скин 5",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  5
+                                   },
+                                   {
+                                       "skinid":  "brrp:m47",
+                                       "item_name":  "M4A1 | Скин 6",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  6
+                                   },
+                                   {
+                                       "skinid":  "brrp:m48",
+                                       "item_name":  "M4A1 | Скин 7",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  7
+                                   },
+                                   {
+                                       "skinid":  "brrp:m49",
+                                       "item_name":  "M4A1 | Скин 8",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  8
+                                   },
+                                   {
+                                       "skinid":  "brrp:m45",
+                                       "item_name":  "M4A1 | Скин 9",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  9
+                                   },
+                                   {
+                                       "skinid":  "brrp:m410",
+                                       "item_name":  "M4A1 | Скин 10",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  10
+                                   },
+                                   {
+                                       "skinid":  "brrp:m411",
+                                       "item_name":  "M4A1 | Скин 11",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  11
+                                   },
+                                   {
+                                       "skinid":  "brrp:m412",
+                                       "item_name":  "M4A1 | Скин 12",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  12
+                                   },
+                                   {
+                                       "skinid":  "brrp:m413",
+                                       "item_name":  "M4A1 | Скин 13",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  13
+                                   },
+                                   {
+                                       "skinid":  "brrp:m414",
+                                       "item_name":  "M4A1 | Скин 14",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  14
+                                   },
+                                   {
+                                       "skinid":  "brrp:m415",
+                                       "item_name":  "M4A1 | Скин 15",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  15
+                                   },
+                                   {
+                                       "skinid":  "brrp:m416",
+                                       "item_name":  "M4A1 | Скин 16",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  16
+                                   },
+                                   {
+                                       "skinid":  "brrp:m417",
+                                       "item_name":  "M4A1 | Скин 17",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  17
+                                   },
+                                   {
+                                       "skinid":  "brrp:m418",
+                                       "item_name":  "M4A1 | Скин 18",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  18
+                                   },
+                                   {
+                                       "skinid":  "brrp:m419",
+                                       "item_name":  "M4A1 | Скин 19",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  19
+                                   },
+                                   {
+                                       "skinid":  "brrp:m420",
+                                       "item_name":  "M4A1 | Скин 20",
+                                       "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                       "custom_model_data":  20
+                                   }
+                               ]
+                 },
+    "ssg08_skins":  {
+                        "primary_gunid":  "brrp:ssg08",
+                        "skins":  [
+                                      {
+                                          "skinid":  "brrp:ssg081",
+                                          "item_name":  "SSG-08 | Скин 1",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  1
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg082",
+                                          "item_name":  "SSG-08 | Скин 2",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  2
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg083",
+                                          "item_name":  "SSG-08 | Скин 3",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  3
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg084",
+                                          "item_name":  "SSG-08 | Скин 4",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  4
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg085",
+                                          "item_name":  "SSG-08 | Скин 5",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  5
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg086",
+                                          "item_name":  "SSG-08 | Скин 6",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  6
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg087",
+                                          "item_name":  "SSG-08 | Скин 7",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  7
+                                      },
+                                      {
+                                          "skinid":  "brrp:ssg088",
+                                          "item_name":  "SSG-08 | Скин 8",
+                                          "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                          "custom_model_data":  8
+                                      }
+                                  ]
+                    },
+    "type20_skins":  {
+                         "primary_gunid":  "brrp:type20",
+                         "skins":  [
+                                       {
+                                           "skinid":  "brrp:type201",
+                                           "item_name":  "Type 20 | Скин 1",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  1
+                                       },
+                                       {
+                                           "skinid":  "brrp:type202",
+                                           "item_name":  "Type 20 | Скин 2",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  2
+                                       },
+                                       {
+                                           "skinid":  "brrp:type203",
+                                           "item_name":  "Type 20 | Скин 3",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  3
+                                       },
+                                       {
+                                           "skinid":  "brrp:type204",
+                                           "item_name":  "Type 20 | Скин 4",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  4
+                                       },
+                                       {
+                                           "skinid":  "brrp:type205",
+                                           "item_name":  "Type 20 | Скин 5",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  5
+                                       },
+                                       {
+                                           "skinid":  "brrp:type206",
+                                           "item_name":  "Type 20 | Скин 6",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  6
+                                       },
+                                       {
+                                           "skinid":  "brrp:type207",
+                                           "item_name":  "Type 20 | Скин 7",
+                                           "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                           "custom_model_data":  7
+                                       }
+                                   ]
+                     },
+    "t81s_skins":  {
+                       "primary_gunid":  "brrp:t81s",
+                       "skins":  [
+                                     {
+                                         "skinid":  "brrp:t81s1",
+                                         "item_name":  "T81S | Скин 1",
+                                         "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                         "custom_model_data":  1
+                                     },
+                                     {
+                                         "skinid":  "brrp:t81s2",
+                                         "item_name":  "T81S | Скин 2",
+                                         "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                         "custom_model_data":  2
+                                     },
+                                     {
+                                         "skinid":  "brrp:t81s3",
+                                         "item_name":  "T81S | Скин 3",
+                                         "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                         "custom_model_data":  3
+                                     },
+                                     {
+                                         "skinid":  "brrp:t81s4",
+                                         "item_name":  "T81S | Скин 4",
+                                         "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                         "custom_model_data":  4
+                                     }
+                                 ]
+                   },
+    "awp_skins":  {
+                      "primary_gunid":  "brrp:ai_awp",
+                      "skins":  [
+                                    {
+                                        "skinid":  "brrp:awpak",
+                                        "item_name":  "AWP | Калашников",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  1
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpblood",
+                                        "item_name":  "AWP | Кровавое месиво",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  2
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpcamo",
+                                        "item_name":  "AWP | Камуфляж",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  3
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpdrag",
+                                        "item_name":  "AWP | Дракон",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  4
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpfire",
+                                        "item_name":  "AWP | Огненный след",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  5
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpforest",
+                                        "item_name":  "AWP | Лес",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  6
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpgold",
+                                        "item_name":  "AWP | Elite",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  7
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpice",
+                                        "item_name":  "AWP | Лёд",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  8
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpkni",
+                                        "item_name":  "AWP | Рыцарь",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  9
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpmetal",
+                                        "item_name":  "AWP | Металл",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  10
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpneon",
+                                        "item_name":  "AWP | Неон",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  11
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpsand",
+                                        "item_name":  "AWP | Пустныя",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  12
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpstal",
+                                        "item_name":  "AWP | Монолит",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  13
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpsws",
+                                        "item_name":  "AWP | Леший",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  14
+                                    },
+                                    {
+                                        "skinid":  "brrp:awptact",
+                                        "item_name":  "AWP | Тактик",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  15
+                                    },
+                                    {
+                                        "skinid":  "brrp:awptengu1",
+                                        "item_name":  "AWP | КиберТенгу",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  16
+                                    },
+                                    {
+                                        "skinid":  "brrp:awptengu2",
+                                        "item_name":  "AWP | КиберТенгу",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  17
+                                    },
+                                    {
+                                        "skinid":  "brrp:awptengu3",
+                                        "item_name":  "AWP | КиберТенгу",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  18
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpwitch",
+                                        "item_name":  "AWP | Сигил",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  19
+                                    },
+                                    {
+                                        "skinid":  "brrp:awpwood",
+                                        "item_name":  "AWP | Дерево",
+                                        "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                        "custom_model_data":  20
+                                    }
+                                ]
+                  },
+    "crossbow_skins":  {
+                           "primary_gunid":  "brrp:nitro_505",
+                           "skins":  [
+                                         {
+                                             "skinid":  "brrp:crosblood",
+                                             "item_name":  "Тактический арбалет | BloodyArrow",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  1
+                                         },
+                                         {
+                                             "skinid":  "brrp:croshunter",
+                                             "item_name":  "Тактический арбалет | Спортивный",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  2
+                                         },
+                                         {
+                                             "skinid":  "brrp:crosice",
+                                             "item_name":  "Тактический арбалет | Обморожение",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  3
+                                         },
+                                         {
+                                             "skinid":  "brrp:crosreaper",
+                                             "item_name":  "Тактический арбалет | TwilightReaper",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  4
+                                         },
+                                         {
+                                             "skinid":  "brrp:crosvan",
+                                             "item_name":  "Тактический арбалет | Хельсинг",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  5
+                                         },
+                                         {
+                                             "skinid":  "brrp:croszomb",
+                                             "item_name":  "Тактический арбалет | Зомби",
+                                             "item_lore":  "Наденьте на оружие\\nв слоте скинов (Z)",
+                                             "custom_model_data":  6
+                                         }
+                                     ]
+                       }
+}
